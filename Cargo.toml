@@ -1,0 +1,23 @@
+[package]
+name = "facthash"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "FactHash — factoradic mix hash"
+publish = false
+
+[dependencies]
+num-bigint = "0.4"
+
+[lib]
+name = "facthash"
+path = "FactHash.rs"
+
+[[bin]]
+name = "test"
+path = "test.rs"
+
+[[bin]]
+name = "FactHash_Tests"
+path = "FactHash_Tests.rs"
+
